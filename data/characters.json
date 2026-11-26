@@ -39,7 +39,7 @@
       "seat": "First Class (posing as flight attendant)",
       "pass": {
         "class": "First",
-        "seat": "2A",
+        "seat": "CREW",
         "zone": "1"
       },
       "teaser": "Tall, gold-eyed, draped in an Air India sari as if she was born in it. She's the second most beautiful woman on the plane and the most elegant by a mile. Every man in First Class has asked her for something he didn't need. She pours without spilling in turbulence, holds the key to every lavatory on board, and feeds so fast the man in 2B thinks he just nodded off. She is the fastest thing in the cabin, and the only passenger who doesn't need the aeroplane to fly. The catch: hollow bones. A hard shove breaks her arm.",
@@ -190,10 +190,10 @@
       "name": "The Chauffeur",
       "fullname": "Aurèle Thibodeau",
       "clan": "Ghoul",
-      "seat": "Economy, next to his patron",
+      "seat": "Economy, Row 18, behind the Business curtain",
       "pass": {
         "class": "Economy",
-        "seat": "29F",
+        "seat": "18C",
         "zone": "4"
       },
       "teaser": "Aurèle Thibodeau: Québécois chauffeur, flat cap, driving gloves, ninety-one years old and looking fifty, and not one word of English in sixty years. The bishop gave him to one of the pack as a gift. He is polite, silent and punctual, and he calls his master patron. He's more than he looks: much older, and much hungrier. Nobody on this plane has a longer game.",

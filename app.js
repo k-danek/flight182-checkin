@@ -291,7 +291,7 @@
 
   // Not real security: anyone reading the page source can see it. It only
   // keeps strangers who stumble on the URL out of the quiz.
-  const BOOKING_REF = 'fiesta60';
+  const BOOKING_REF = 'prague2627';
 
   document.getElementById('checkin-form').addEventListener('submit', (e) => {
     e.preventDefault();
