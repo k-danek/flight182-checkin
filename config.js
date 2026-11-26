@@ -11,5 +11,5 @@
 // Once you've deployed the Apps Script backend and pasted its URL below,
 // results are recorded and duplicate characters are avoided automatically.
 window.CONFIG = {
-  BACKEND_URL: 'https://script.google.com/macros/s/AKfycbyej_bHfKEeKSLLwm3pFR9OpFfDntPtwd2jzoZxTqTsO5mM1PoSzj5UAgAF20JPVosc/exec'
+  BACKEND_URL: 'https://script.google.com/macros/s/AKfycbwP_EokjCJK98x6RKD5oUwTqHQycxAksXkVtq7cRYKzb27A_Ry98dkcxiWmdKtOstzVvg/exec'
 };
